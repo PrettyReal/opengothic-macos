@@ -1,0 +1,3 @@
+#!/bin/bash
+DIR="$(cd "$(dirname "$0")" && pwd)"
+exec "$DIR/Gothic2Notr" -g "$HOME/Desktop/Gothic"
